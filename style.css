@@ -1,0 +1,213 @@
+/* Selector universal untuk semua elemen - reset default browser */
+* {
+    box-sizing: border-box; /* Mengatur model box-sizing agar padding dan border termasuk dalam lebar/tinggi total */
+    font-family: 'Arial', sans-serif; /* Mengatur font default untuk semua elemen */
+    margin: 0; /* Menghapus margin default */
+    padding: 0; /* Menghapus padding default */
+}
+
+/* Selector untuk elemen body - bagian utama halaman */
+body {
+    background-image: url('DSC6259.JPG'); /* Warna latar belakang halaman */
+    background-size: cover;
+    background-position: center;
+    color: #333; /* Warna teks default */
+    line-height: 1.6; /* Tinggi baris untuk keterbacaan teks */
+}
+
+/* Header & Navigasi */
+/* Selector untuk header sekolah */
+.header-sekolah {
+    background-color: #009c15; /* Warna latar belakang header */
+    color: white; /* Warna teks header */
+    padding: 20px; /* Ruang dalam header */
+    text-align: center; /* Posisi teks di tengah */
+}
+
+/* Selector untuk container logo di dalam header */
+.logo-container h1 {
+    margin-bottom: 5px; /* Margin bawah untuk jarak */
+}
+
+/* Selector untuk navigasi ul */
+nav ul {
+    list-style: none; /* Menghapus bullet point dari list */
+    margin-top: 15px; /* Margin atas untuk jarak */
+}
+
+/* Selector untuk item list navigasi */
+nav ul li {
+    display: inline; /* Menampilkan item secara horizontal */
+    margin: 0 15px; /* Margin kiri kanan untuk jarak antar item */
+}
+
+/* Selector untuk link di dalam navigasi */
+nav ul li a {
+    color: #1fe2dc; /* Warna teks link */
+    font-weight: bold; /* Membuat teks tebal */
+    text-decoration: none; /* Menghapus garis bawah default */
+
+}
+
+/* Selector untuk efek hover pada link navigasi */
+nav ul li a:hover {
+    text-decoration: underline; /* Menambahkan garis bawah saat hover */
+}
+
+/* Tata Letak Utama */
+/* Selector untuk container utama */
+.container {
+    margin: 30px auto; /* Margin atas bawah dan auto untuk centering */
+    max-width: 1000px; /* Lebar maksimal container */
+    padding: 0 20px; /* Padding kiri kanan */
+}
+
+/* Selector untuk bagian info */
+.info-section {
+     /* Latar belakang putih */
+    border: 4px solid rgba(255, 255, 255, 0.05);
+    border-left: 5px solid #009c15; /* Border kiri berwarna */
+    border-radius: 8px; /* Sudut melengkung */
+    backdrop-filter: blur(5px); /*membuat efek latar belakang ala ala liquid glass*/
+    -webkit-backdrop-filter: blur(5px);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.05); /* Bayangan halus */
+    margin-bottom: 25px; /* Margin bawah */
+    padding: 20px; /* Ruang dalam */
+    color: #ffffff;
+    text-align: center; /*posisi teks agar di tengah*/
+    margin-bottom: 5px;
+    font-weight: 200; /*berfungsi untuk ketebalan dan ukuran font*/
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+  /*berfungsi untuk styling  heading pendaftaran ekstrakulikuler semester ganjil*/
+h2 {
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 5px;
+    font-weight: 700;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+
+}
+
+
+
+
+
+/* Selector untuk wrapper konten */
+.content-wrapper {
+    display: flex; /* Menggunakan flexbox untuk layout */
+    flex-wrap: wrap; /* Membungkus item jika perlu */
+    gap: 20px; /* Jarak antar item */
+}
+
+/* Selector untuk container form dan output */
+.form-container,
+.output-container {
+     /* Latar belakang putih */
+    border-radius: 8px; /* Sudut melengkung */
+    border: 4px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* Bayangan halus */
+    backdrop-filter: blur(5px); /*efek latar belakang blur ala ala liquid glass
+    -webkit-backdrop-filter: blur(5px);
+    flex: 1; /* Membuat item fleksibel */
+    min-width: 300px; /* Lebar minimal */
+    padding: 25px; /* Ruang dalam */
+    color: #ffffff;
+    margin-bottom: 5px;
+    font-weight: 700; /* membuat file lebih tebal */
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Elemen Formulir */
+/* Selector untuk grup form */
+.form-group {
+    margin-bottom: 15px; /* Margin bawah untuk jarak */
+}
+
+/* Selector untuk label form */
+label {
+    display: block; /* Menampilkan sebagai blok */
+    font-size: 14px; /* Ukuran font */
+    font-weight: bold; /* Membuat teks tebal */
+    margin-bottom: 5px; /* Margin bawah */
+}
+
+/* Selector untuk input dan select */
+input,
+select {
+    border: 1px solid #ccc; /* Border abu-abu */
+    border-radius: 4px; /* Sudut melengkung */
+    padding: 10px; /* Ruang dalam */
+    width: 100%; /* Lebar penuh */
+}
+
+/* Selector untuk button */
+button {
+    background-color: #38ada9; /* Warna latar belakang */
+    border: none; /* Tanpa border */
+    border-radius: 4px; /* Sudut melengkung */
+    color: black; /* Warna teks */
+    cursor: pointer; /* Kursor pointer saat hover */
+    font-weight: bold; /* Teks tebal */
+    padding: 12px; /* Ruang dalam */
+    transition: 0.3s; /* Transisi halus */
+    width: 100%; /* Lebar penuh */
+}
+
+/* Selector untuk efek hover pada button */
+button:hover {
+    background-color: #079992; /* Warna latar saat hover */
+}
+
+/* Notifikasi & Peserta */
+/* Selector untuk error yang tersembunyi */
+.error-hidden {
+    display: none; /* Menyembunyikan elemen */
+}
+
+/* Selector untuk error yang terlihat */
+.error-visible {
+    color: #e55039; /* Warna teks merah */
+    display: block; /* Menampilkan sebagai blok */
+    font-size: 13px; /* Ukuran font */
+    font-weight: bold; /* Teks tebal */
+    margin-top: 10px; /* Margin atas */
+}
+
+/* Selector untuk kartu siswa */
+.card-siswasekolah {
+    background: #f1f2f6; /* Latar belakang abu terang */
+    border: 1px solid #dfe4ea; /* Border tipis */
+    border-radius: 6px; /* Sudut melengkung */
+    margin-bottom: 10px; /* Margin bawah */
+    padding: 15px; /* Ruang dalam */
+    
+}
+
+/* Selector untuk heading dalam kartu siswa */
+.card-siswa h4 {
+    color: #0c2461; /* Warna teks */
+    margin-bottom: 5px; /* Margin bawah */
+    border-radius: 6px;
+    
+
+}
+
+/* Selector untuk list kosong */
+.empty-list {
+    color: #747d8c; /* Warna teks abu */
+    font-style: italic; /* Gaya font miring */
+    margin-top: 20px; /* Margin atas */
+    text-align: center; /* Teks di tengah */
+}
+
+/* Footer */
+/* Selector untuk footer sekolah */
+.footer-sekolah {
+    background-color: #009c15; /* Warna latar belakang */
+    color: white; /* Warna teks */
+    margin-top: 40px; /* Margin atas */
+    padding: 20px; /* Ruang dalam */
+    text-align: center; /* Teks di tengah */
+}
